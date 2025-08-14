@@ -1,0 +1,3 @@
+MAX_CHARS_READ = 10000
+MAX_LOOPS = 20
+WORKING_DIR = "./calculator"
